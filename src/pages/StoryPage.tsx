@@ -18,7 +18,7 @@ export default function StoryPage() {
       {ch.map((c, i) => (
         <section key={c.n} className={`${c.bg} px-[5vw] py-20`}>
           <div className={`mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-2 ${i % 2 ? 'lg:[&>div:first-child]:order-2' : ''}`}>
-            <div data-reveal className="overflow-hidden rounded-t-[999px] rounded-b-[40px] border-[6px] border-cocoa shadow-[0_14px_0_rgba(43,24,16,.16)]"><img data-parallax="12" src={c.img} alt="" className="aspect-[4/5] size-full scale-[1.15] object-cover" /></div>
+            <div data-reveal className="overflow-hidden rounded-t-[999px] rounded-b-[40px] border-[6px] border-cocoa shadow-[0_14px_0_rgba(43,24,16,.16)]"><img loading="lazy" decoding="async" data-parallax="12" src={c.img} alt="" className="aspect-[4/5] size-full scale-[1.15] object-cover" /></div>
             <div><div className="ltr-force font-display text-8xl font-black text-zest" data-reveal>{c.n}</div><h2 className="h2 mt-2" data-reveal>{t(c.en, c.ar)}</h2><p className="mt-5 max-w-lg text-lg" data-reveal>{t(c.den, c.dar)}</p></div>
           </div>
         </section>

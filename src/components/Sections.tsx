@@ -52,7 +52,7 @@ export function SignatureScroll() {
             const d = dishById(id)
             return (
               <article key={id} dir={lang === 'ar' ? 'rtl' : 'ltr'} data-cursor={t('Add', 'أضف')} className="group w-[76vw] max-w-[400px] shrink-0 rounded-[36px] bg-milk p-3 shadow-[0_8px_0_rgba(43,24,16,.12)] transition-transform duration-500 hover:-translate-y-2 hover:-rotate-1 lg:w-[26vw]">
-                <div className="relative aspect-[4/5] overflow-hidden rounded-t-[999px] rounded-b-[28px]"><img src={d.img} alt={t(d.en, d.ar)} className="sig-img size-full object-cover" /><span className="absolute start-4 top-6 rounded-full bg-cocoa px-3 py-1 font-display text-sm font-bold text-butter">0{i + 1}</span></div>
+                <div className="relative aspect-[4/5] overflow-hidden rounded-t-[999px] rounded-b-[28px]"><img loading="lazy" decoding="async" src={d.img} alt={t(d.en, d.ar)} className="sig-img size-full object-cover" /><span className="absolute start-4 top-6 rounded-full bg-cocoa px-3 py-1 font-display text-sm font-bold text-butter">0{i + 1}</span></div>
                 <div className="flex items-center justify-between gap-3 px-3 pb-3 pt-4">
                   <div><h3 className="font-display text-xl font-black leading-tight">{t(d.en, d.ar)}</h3><p className="text-sm font-bold text-zest">{egp(d.price)}</p></div>
                   <button aria-label="Add" onClick={() => add({ key: d.id, en: d.en, ar: d.ar, price: d.price })} className="grid size-12 shrink-0 place-items-center rounded-full bg-zest text-white transition hover:rotate-90 hover:scale-110 cursor-pointer"><Plus /></button>
@@ -102,7 +102,7 @@ export function SlowMorning() {
         <div className="relative mx-auto aspect-[4/5] h-[72vh]">
           {STEPS.map((x, i) => (
             <div key={i} className={`absolute inset-0 overflow-hidden rounded-t-[999px] rounded-b-[44px] border-[6px] border-cocoa shadow-[0_14px_0_rgba(43,24,16,.18)] transition-all duration-700 ${i === a ? 'scale-100 opacity-100' : 'scale-90 opacity-0'}`} style={{ transform: i === a ? 'rotate(0)' : 'rotate(5deg) scale(.9)' }}>
-              <img src={x.img} alt="" className="size-full object-cover" />
+              <img loading="lazy" decoding="async" src={x.img} alt="" className="size-full object-cover" />
             </div>
           ))}
         </div>
@@ -112,7 +112,7 @@ export function SlowMorning() {
         <div className="mt-8 grid gap-6">
           {STEPS.map((x, i) => (
             <div key={i} data-reveal className="overflow-hidden rounded-[32px] bg-milk shadow-[0_6px_0_rgba(43,24,16,.14)]">
-              <img src={x.img} alt="" className="aspect-[16/10] w-full object-cover" />
+              <img loading="lazy" decoding="async" src={x.img} alt="" className="aspect-[16/10] w-full object-cover" />
               <div className="p-6"><div className="ltr-force font-display text-5xl font-black text-zest">{x.time}</div><h3 className="mt-1 font-display text-2xl font-black">{t(x.en, x.ar)}</h3><p className="mt-1 opacity-80">{t(x.den, x.dar)}</p></div>
             </div>
           ))}
@@ -135,7 +135,7 @@ export function BrunchTable() {
     <section className="px-[5vw] py-28">
       <div className="mb-10 max-w-2xl" data-reveal><span className="kick">{t('THE BRUNCH TABLE', 'ترابيزة البرانش')}</span><h2 className="h2 mt-4">{t('Poke around the table.', 'لف على الترابيزة.')}</h2><p className="mt-4 text-lg opacity-80">{t('Tap a glowing dot to see what is on the table and add it to your order.', 'دوس على النقطة المنورة تشوف الطبق وضيفه لطلبك.')}</p></div>
       <div className="relative mx-auto max-w-6xl overflow-hidden rounded-[40px] border-[6px] border-cocoa shadow-[0_14px_0_rgba(43,24,16,.16)]" data-reveal>
-        <img src={IMG.spread} alt="Brunch table" className="aspect-[3/2] w-full object-cover max-md:aspect-[4/5]" style={{ objectPosition: 'center' }} />
+        <img loading="lazy" decoding="async" src={IMG.spread} alt="Brunch table" className="aspect-[3/2] w-full object-cover max-md:aspect-[4/5]" style={{ objectPosition: 'center' }} />
         {SPOTS.map((s, i) => (
           <button key={i} aria-label="Dish" onClick={() => setO(i)} className="group absolute z-10 -ms-5 -mt-5 grid size-10 place-items-center cursor-pointer" style={{ left: `${s.x}%`, top: `${s.y}%` }}>
             <span className="absolute size-10 animate-ping rounded-full bg-butter/80" />
@@ -144,7 +144,7 @@ export function BrunchTable() {
         ))}
         {d && (
           <div key={o} className="popin absolute inset-x-3 bottom-3 flex items-center gap-4 rounded-[28px] bg-milk p-3 pe-5 shadow-[0_6px_0_rgba(43,24,16,.2)] md:inset-x-auto md:bottom-6 md:start-6 md:w-[380px]">
-            <img src={d.img} alt="" className="size-20 shrink-0 rounded-2xl object-cover" />
+            <img loading="lazy" decoding="async" src={d.img} alt="" className="size-20 shrink-0 rounded-2xl object-cover" />
             <div className="min-w-0 flex-1"><b className="block font-display text-lg leading-tight">{t(d.en, d.ar)}</b><span className="text-sm font-bold text-zest">{egp(d.price)}</span></div>
             <button className="btn !px-4 !py-2.5 text-sm" onClick={() => add({ key: d.id, en: d.en, ar: d.ar, price: d.price })}><Plus size={16} /> {t('Add', 'أضف')}</button>
             <button aria-label="Close" onClick={() => setO(null)} className="absolute -end-2 -top-2 grid size-7 place-items-center rounded-full bg-cocoa text-cream cursor-pointer"><X size={14} /></button>

@@ -25,7 +25,7 @@ export default function BuildPage() {
       <section className="grid items-start gap-12 px-[5vw] py-16 lg:grid-cols-[1fr_1.1fr]">
         <div className="top-24 overflow-hidden rounded-[40px] border-[6px] border-cocoa bg-butter lg:sticky">
           <div className="relative aspect-[4/3]">
-            <img key={base} src={PHOTOS[base]} alt="Pancakes" className="popin size-full object-cover" />
+            <img loading="lazy" decoding="async" key={base} src={PHOTOS[base]} alt="Pancakes" className="popin size-full object-cover" />
             <div className="absolute inset-x-0 bottom-0 flex flex-wrap gap-2 bg-gradient-to-t from-cocoa/85 to-transparent p-5 pt-16">
               {tops.map((i) => <span key={i} className="popin rounded-full bg-butter px-3 py-1 text-sm font-bold">{TOPS[i][L]}</span>)}
               <span className="rounded-full px-3 py-1 text-sm font-bold text-white" style={{ background: SAUCES[sauce].c }}>{SAUCES[sauce][L]}</span>

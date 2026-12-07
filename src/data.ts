@@ -1,25 +1,28 @@
-import hero from './assets/img/hero.jpg'
-import spread from './assets/img/spread.jpg'
-import panBlue from './assets/img/panBlue.jpg'
-import panRed from './assets/img/panRed.jpg'
-import panHoney from './assets/img/panHoney.jpg'
-import frenchToast from './assets/img/frenchToast.jpg'
-import waffle from './assets/img/waffle.jpg'
-import crepe from './assets/img/crepe.jpg'
-import eggs from './assets/img/eggs.jpg'
-import eggToast from './assets/img/eggToast.jpg'
-import avocado from './assets/img/avocado.jpg'
-import croissant from './assets/img/croissant.jpg'
-import croissant2 from './assets/img/croissant2.jpg'
-import latte from './assets/img/latte.jpg'
-import latte2 from './assets/img/latte2.jpg'
-import latte3 from './assets/img/latte3.jpg'
-import juice from './assets/img/juice.jpg'
-import grilled from './assets/img/grilled.jpg'
-import bread from './assets/img/bread.jpg'
-import fruit from './assets/img/fruit.jpg'
-import yogurt from './assets/img/yogurt.jpg'
-import cafe from './assets/img/cafe.jpg'
+// Photos ship as compressed WebP files in /public/img, so they stay out of the inlined
+// HTML bundle and can be cached and lazy-loaded. Source JPEGs stay in src/assets/img.
+const A = (n: string) => `${import.meta.env.BASE_URL}img/${n}.webp`
+const hero = A('hero')
+const spread = A('spread')
+const panBlue = A('panBlue')
+const panRed = A('panRed')
+const panHoney = A('panHoney')
+const frenchToast = A('frenchToast')
+const waffle = A('waffle')
+const crepe = A('crepe')
+const eggs = A('eggs')
+const eggToast = A('eggToast')
+const avocado = A('avocado')
+const croissant = A('croissant')
+const croissant2 = A('croissant2')
+const latte = A('latte')
+const latte2 = A('latte2')
+const latte3 = A('latte3')
+const juice = A('juice')
+const grilled = A('grilled')
+const bread = A('bread')
+const fruit = A('fruit')
+const yogurt = A('yogurt')
+const cafe = A('cafe')
 
 export const IMG = { hero, spread, panBlue, panRed, panHoney, frenchToast, waffle, crepe, eggs, eggToast, avocado, croissant, croissant2, latte, latte2, latte3, juice, grilled, bread, fruit, yogurt, cafe }
 

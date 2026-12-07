@@ -70,10 +70,10 @@ export default function Home() {
         </div>
         <div className="relative z-10 mx-auto w-full max-w-[520px] lg:max-w-none lg:justify-self-end">
           <div className="h-arch mx-auto aspect-[4/5] w-[min(440px,86%)] overflow-hidden rounded-t-[999px] rounded-b-[40px] border-[6px] border-cocoa bg-milk shadow-[0_14px_0_rgba(43,24,16,.18)]">
-            <img src={IMG.hero} alt="Brunch spread" className="size-full scale-110 object-cover" />
+            <img fetchPriority="high" decoding="async" src={IMG.hero} alt="Brunch spread" className="size-full scale-110 object-cover" />
           </div>
-          <div className="h-float absolute -start-2 top-[14%] size-28 overflow-hidden rounded-full border-4 border-cocoa lg:size-36"><img src={IMG.panBlue} alt="" className="size-full object-cover" /></div>
-          <div className="h-float absolute -end-2 bottom-[12%] size-28 overflow-hidden rounded-full border-4 border-cocoa lg:size-36"><img src={IMG.latte} alt="" className="size-full object-cover" /></div>
+          <div className="h-float absolute -start-2 top-[14%] size-28 overflow-hidden rounded-full border-4 border-cocoa lg:size-36"><img loading="lazy" decoding="async" src={IMG.panBlue} alt="" className="size-full object-cover" /></div>
+          <div className="h-float absolute -end-2 bottom-[12%] size-28 overflow-hidden rounded-full border-4 border-cocoa lg:size-36"><img loading="lazy" decoding="async" src={IMG.latte} alt="" className="size-full object-cover" /></div>
           <div className="wob whitespace-pre-line absolute end-[2%] top-[4%] grid size-24 place-items-center rounded-full bg-blueberry text-center text-sm font-bold leading-tight text-butter shadow-[0_6px_0_rgba(43,24,16,.2)] lg:size-28">{t('No rush.\nSeriously.', 'مفيش\nاستعجال')}</div>
         </div>
       </section>
@@ -85,7 +85,7 @@ export default function Home() {
       <BrunchTable />
       <section className="grid items-center gap-14 px-[5vw] pt-28 lg:grid-cols-2">
         <div className="relative" data-reveal>
-          <div className="aspect-[4/3] overflow-hidden rounded-[40px] border-[6px] border-cocoa"><img data-parallax="14" src={IMG.cafe} alt="Sunday Club interior" className="size-[120%] max-w-none -translate-y-[8%] object-cover" /></div>
+          <div className="aspect-[4/3] overflow-hidden rounded-[40px] border-[6px] border-cocoa"><img loading="lazy" decoding="async" data-parallax="14" src={IMG.cafe} alt="Sunday Club interior" className="size-[120%] max-w-none -translate-y-[8%] object-cover" /></div>
           <div className="wob whitespace-pre-line absolute -bottom-6 end-4 grid size-28 place-items-center rounded-full bg-pistachio text-center text-sm font-bold leading-tight shadow-[0_6px_0_rgba(43,24,16,.2)]">{t('Open\nall day', 'مفتوح\nطول اليوم')}</div>
         </div>
         <div>
@@ -113,7 +113,7 @@ export default function Home() {
           </div>
           <div className="relative mx-auto aspect-square w-[min(480px,90%)]" data-reveal>
             <div className="spin-slow absolute -inset-6 rounded-full border-[3px] border-dashed border-butter/60" />
-            <img src={IMG.crepe} alt="Strawberry crêpes" className="float size-full rounded-full border-[6px] border-butter object-cover" />
+            <img loading="lazy" decoding="async" src={IMG.crepe} alt="Strawberry crêpes" className="float size-full rounded-full border-[6px] border-butter object-cover" />
           </div>
         </div>
       </section>
@@ -149,7 +149,7 @@ export default function Home() {
           { to: '/reserve', img: IMG.spread, c: 'bg-peach', en: 'Save your table', ar: 'احجز طاولتك', den: 'Brunch is better with a table waiting.', dar: 'البرانش أحلى والطاولة مستنياك.' },
         ].map((c) => (
           <Link key={c.to} to={c.to} data-reveal className={`group relative flex min-h-80 flex-col justify-end overflow-hidden rounded-[32px] p-7 ${c.c}`}>
-            <img src={c.img} alt="" className="absolute inset-0 size-full object-cover opacity-90 transition duration-700 group-hover:scale-110" />
+            <img loading="lazy" decoding="async" src={c.img} alt="" className="absolute inset-0 size-full object-cover opacity-90 transition duration-700 group-hover:scale-110" />
             <div className="absolute inset-0 bg-gradient-to-t from-cocoa/80 via-cocoa/10 to-transparent" />
             <div className="relative text-cream"><h3 className="font-display text-3xl font-black">{t(c.en, c.ar)}</h3><p className="mt-1 opacity-90">{t(c.den, c.dar)}</p>
               <span className="mt-4 grid size-12 place-items-center rounded-full bg-butter text-cocoa transition group-hover:rotate-45"><ArrowUpRight /></span></div>
