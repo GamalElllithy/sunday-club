@@ -58,5 +58,5 @@ export const DISHES: Dish[] = [
 ]
 export const dishById = (id: string) => DISHES.find((d) => d.id === id)!
 
-export const WA = '201069770082' // demo number: replace with the cafe's WhatsApp
+export const WA = '201000000000' // placeholder demo line: replace with the cafe's real WhatsApp
 export const waLink = (msg: string) => `https://wa.me/${WA}?text=${encodeURIComponent(msg)}`
